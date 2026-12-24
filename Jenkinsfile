@@ -37,9 +37,9 @@ pipeline {
         }
 
         stage('Deploy') {
-            when {
-                branch 'main'
-            }
+           when {
+   			 branch 'master'
+			}
             steps {
                 withCredentials([usernamePassword(
                     credentialsId: 'payment-db-credentials',
